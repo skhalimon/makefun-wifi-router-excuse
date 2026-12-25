@@ -25,3 +25,4 @@ The excuse blames corporate jargon, not weak signal.
 Counting to the ninth time makes the frustration concrete.
 Even the hardware has a breaking point.
 The dropped call becomes a mercy killing.
+One line, no second line, under the character cap.
